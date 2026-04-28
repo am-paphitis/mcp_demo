@@ -1,0 +1,24 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "remote-mcp": {
+      "type": "remote",
+      // Or ["bun", "x", "my-mcp-command"]
+      // "command": ["python", "-m", "mcp_server.server"],
+      "url": "http://127.0.0.1:8001/mcp",
+      "enabled": true,
+      // "environment": {
+      //   "DATABASE_PATH": "data/demo.db",
+      // },
+    },
+    "local-mcp": {
+      "type": "local",
+      // Or ["bun", "x", "my-mcp-command"]
+      "command": ["C:\\Users\\arpik\\MyDocuments\\ArisWork_CUT\\CSE_327_Spring_2026_Labs\\Coding-Agents\\coding-agent-demo\\.venv\\Scripts\\python.exe", "-m", "mcp_server.server"],
+      "enabled": true,
+      "environment": {
+        "DATABASE_PATH": "C:\\Users\\arpik\\MyDocuments\\ArisWork_CUT\\CSE_327_Spring_2026_Labs\\Coding-Agents\\coding-agent-demo\\data\\demo.db",
+      },
+    },
+  },
+}

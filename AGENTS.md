@@ -15,6 +15,10 @@ The code should stay simple, explicit, and easy to explain in class.
 - Use SQLite through the standard library unless there is a strong reason not to.
 - Run `pytest -q` before claiming the project is working.
 
+## Tool use
+
+Use the `dev_context` tool when you need to understand the local environment, Python version, operating system, or current Git branch.
+
 ## App commands
 
 Install dependencies:

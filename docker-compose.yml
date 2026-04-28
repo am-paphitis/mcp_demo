@@ -10,13 +10,29 @@ services:
     environment:
       - DATABASE_PATH=/data/demo.db
 
+  # mcp:
+  #   build:
+  #     context: .
+  #     dockerfile: docker/Dockerfile.mcp
+  #   volumes:
+  #     - ./data:/data
+  #   environment:
+  #     - DATABASE_PATH=/data/demo.db
+  #   stdin_open: true
+  #   tty: true
+
   mcp:
     build:
       context: .
       dockerfile: docker/Dockerfile.mcp
+    env_file:
+      - .env
+    ports:
+      - "8001:8001"
     volumes:
       - ./data:/data
     environment:
       - DATABASE_PATH=/data/demo.db
-    stdin_open: true
-    tty: true
+      - MCP_HOST=0.0.0.0
+      - MCP_PORT=8001
+      - MCP_PATH=/mcp
